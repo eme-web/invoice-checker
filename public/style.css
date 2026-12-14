@@ -1,0 +1,39 @@
+body {
+  max-width: 40rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: system-ui, sans-serif;
+  color: #1f2933;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+li {
+  margin-bottom: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+}
+strong {
+  text-transform: capitalize;
+}
+small {
+  display: block;
+  color: #627d98;
+}
+button {
+  margin: 0.75rem 0.5rem 0 0;
+  padding: 0.4rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+.approved {
+  color: #0b6e4f;
+}
+.rejected,
+#message {
+  color: #b42318;
+}

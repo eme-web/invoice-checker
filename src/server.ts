@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import express, { type ErrorRequestHandler } from "express";
 import { z } from "zod";
 import { basicAuth } from "./auth.js";
@@ -15,7 +16,13 @@ const Decision = z.object({ decision: z.enum(["approved", "rejected"]) });
 const FlagId = z.coerce.number().int().positive().max(2_147_483_647);
 
 const app = express();
+app.use((_req, res, next) => {
+  // Only run our own scripts, and don't let other sites frame the page
+  res.set("Content-Security-Policy", "default-src 'self'; frame-ancestors 'none'");
+  next();
+});
 app.use(basicAuth(REVIEWER_NAME, REVIEWER_PASSWORD)); // every route needs a login
+app.use(express.static(fileURLToPath(new URL("../public", import.meta.url))));
 app.use(express.json());
 
 app.post("/purchase-orders", async (req, res) => {
