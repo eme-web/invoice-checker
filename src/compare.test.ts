@@ -39,3 +39,7 @@ test("flags duplicate invoice", () => {
   const seen = new Set([invoiceKey(invoice)]);
   assert.deepEqual(types(compare(po, invoice, seen)), ["duplicate_invoice"]);
 });
+
+test("flags an invoice whose PO is not on file", () => {
+  assert.deepEqual(types(compare(undefined, invoice)), ["po_mismatch"]);
+});

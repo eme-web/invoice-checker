@@ -22,7 +22,7 @@ export const invoiceKey = (i: Invoice) =>
   `${clean(i.vendor)}|${clean(i.invoiceNumber)}`;
 
 export function compare(
-  po: PurchaseOrder,
+  po: PurchaseOrder | undefined,
   invoice: Invoice,
   seen: Set<string> = new Set(),
 ): Flag[] {
@@ -33,6 +33,13 @@ export function compare(
       type: "duplicate_invoice",
       basis: `Invoice ${invoice.invoiceNumber} from ${invoice.vendor} was already received`,
     });
+  }
+  if (!po) {
+    flags.push({
+      type: "po_mismatch",
+      basis: `No purchase order ${invoice.poNumber} is on file`,
+    });
+    return flags;
   }
   if (clean(po.poNumber) !== clean(invoice.poNumber)) {
     flags.push({

@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "tsx --test src/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx --env-file=.env src/run.ts",
+    "dev": "tsx --env-file=.env src/server.ts",
+    "smoke": "tsx --env-file=.env src/smoke.ts"
   },
   "keywords": [],
   "author": "",
@@ -11,11 +15,15 @@
   "description": "",
   "type": "module",
   "dependencies": {
+    "express": "^5.3.0",
     "openai": "^7.74.0",
+    "pg": "^8.23.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   }
