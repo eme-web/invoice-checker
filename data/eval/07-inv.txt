@@ -1,0 +1,6 @@
+INVOICE RG-5520
+From: Rivergate Interiors
+Ref: PO-107
+CHR-01 | Office chair | Qty 3 | NGN 45,000
+DSK-02 | Office desk  | Qty 1 | NGN 80,000
+Total NGN 215,000

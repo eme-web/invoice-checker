@@ -1,0 +1,5 @@
+PURCHASE ORDER PO-101
+Vendor: Acme Supplies
+SKU A4-80 | A4 paper ream | Qty 20 | Unit price NGN 4,500
+SKU PEN-BL | Blue pens, box | Qty 10 | Unit price NGN 2,000
+Total: NGN 110,000

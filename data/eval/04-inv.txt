@@ -1,0 +1,5 @@
+Northwell Hardware - Tax Invoice NH-9031
+Purchase order: PO-104
+LMP-LED  LED bulb             30 @ 1,200.00 NGN
+SCK-2W   Double wall socket    5 @ 3,000.00 NGN
+TOTAL 51,000.00 NGN

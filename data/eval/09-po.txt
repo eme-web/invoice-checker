@@ -1,0 +1,5 @@
+PURCHASE ORDER PO-109
+Vendor: Greenbay Cleaning
+DET-5L | Detergent 5L | Qty 12 | NGN 3,000
+MOP-01 | Mop          | Qty 4  | NGN 2,500
+Total NGN 46,000 (prices exclude VAT at 7.5%)

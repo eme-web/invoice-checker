@@ -1,0 +1,8 @@
+Bluegate Traders
+Purchase Order: PO-102
+
+Item      Description     Qty   Unit (NGN)
+TNR-05    Printer toner   4     35,000
+STP-01    Stapler         6     1,500
+
+Order total (NGN): 149,000

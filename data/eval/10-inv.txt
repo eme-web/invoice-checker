@@ -1,0 +1,7 @@
+INVOICE OP-3309
+Orchard Print Co
+Order ref: PO-110
+Currency: USD
+BRC-A5 | A5 brochure    | Qty 500 | 120
+BNR-01 | Roll-up banner | Qty 2   | 25,000
+Total: 110,000

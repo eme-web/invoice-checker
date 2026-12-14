@@ -1,0 +1,6 @@
+SECOND COPY - please process for payment
+Acme Supplies            Invoice number: INV-101
+Purchase order: PO-101
+A4 paper ream (A4-80): 20 x ₦4,500
+Blue pens, box (PEN-BL): 10 x ₦2,000
+Balance due: ₦110,000

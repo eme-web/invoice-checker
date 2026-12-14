@@ -1,0 +1,5 @@
+PURCHASE ORDER PO-107
+Vendor: Cedarline Furniture
+CHR-01 | Office chair | Qty 3 | NGN 45,000
+DSK-02 | Office desk  | Qty 1 | NGN 80,000
+Total NGN 215,000

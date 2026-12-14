@@ -1,0 +1,5 @@
+PURCHASE ORDER PO-105
+To: Kite and Lantern Supplies
+WTR-19L | Dispenser water 19L | 15 units | NGN 1,800 per unit
+CUP-01  | Paper cups, pack    | 8 units  | NGN 900 per unit
+Total NGN 34,200

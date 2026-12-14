@@ -1,0 +1,5 @@
+PURCHASE ORDER PO-103
+Supplier: Palmridge Stationery
+100 x Manila folders (FLD-10) at ₦150 each
+200 x C4 envelopes (ENV-C4) at ₦80 each
+Order value: ₦31,000

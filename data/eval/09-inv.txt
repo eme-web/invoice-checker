@@ -1,0 +1,8 @@
+INVOICE GB-1180
+Greenbay Cleaning
+PO: PO-109
+DET-5L | Detergent 5L | Qty 12 | NGN 3,000
+MOP-01 | Mop          | Qty 4  | NGN 2,500
+Subtotal   NGN 46,000
+VAT 7.5%   NGN  3,450
+Total due  NGN 49,450

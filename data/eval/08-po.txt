@@ -1,0 +1,5 @@
+PURCHASE ORDER PO-108
+Vendor: Sunfield IT Services
+CBL-HD HDMI cable, qty 10, unit price NGN 2,500
+MSE-01 Wireless mouse, qty 10, unit price NGN 4,000
+Total NGN 65,000
