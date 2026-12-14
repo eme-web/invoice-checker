@@ -1,0 +1,5 @@
+INVOICE INV-001
+From: Acme Supplies
+Ref: PO-001
+SKU A4 | A4 paper | Qty 12 | Unit price NGN 5,500
+Total: NGN 66,000
